@@ -1,0 +1,6 @@
+{
+  "name": "Catur Pro",
+  "description": "Game catur offline modern Orang vs Komputer dengan AI Level 1 sampai 10, fitur undo, petunjuk langkah, serta simpan dan muat permainan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
